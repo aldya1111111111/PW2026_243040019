@@ -1,0 +1,314 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #17221c;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  background: #101812;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #45583f;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #f5b942;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-menu a {
+  color: #ddd;
+}
+
+.nav-menu a:hover,
+.nav-menu a.aktif {
+  color: #f5b942;
+}
+
+.hero {
+  padding: 80px 8%;
+  min-height: 420px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(120deg, #355b35, #17221c);
+}
+
+.hero h1 {
+  font-size: 45px;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #f5b942;
+}
+
+.hero p {
+  max-width: 550px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.hero-icon {
+  font-size: 140px;
+}
+
+.label,
+.page-heading span {
+  color: #f5b942;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.btn {
+  display: inline-block;
+  background: #c88726;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 7px;
+  margin-top: 20px;
+  border: none;
+}
+
+.btn:hover {
+  background: #e5a83e;
+}
+
+.container {
+  padding: 50px 8%;
+}
+
+.container > h1 {
+  margin: 15px 0;
+}
+
+.container > p {
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.grid,
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.card {
+  background: #26362a;
+  border: 1px solid #435b44;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #f5b942;
+}
+
+.card-icon {
+  font-size: 65px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #ccc;
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+.card a {
+  display: block;
+  color: #f5b942;
+  margin-top: 18px;
+}
+
+.tag {
+  display: inline-block;
+  background: #45583f;
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: #f5b942;
+  font-size: 13px;
+}
+
+.search {
+  width: 100%;
+  padding: 15px;
+  background: #26362a;
+  color: white;
+  border: 1px solid #526b4e;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.search:focus {
+  outline: 2px solid #f5b942;
+}
+
+.page-heading {
+  margin-bottom: 30px;
+}
+
+.page-heading h1 {
+  margin: 15px 0;
+  font-size: 35px;
+}
+
+.page-heading p {
+  color: #ccc;
+}
+
+.detail {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 50px 8%;
+  min-height: 500px;
+}
+
+.detail-icon {
+  width: 230px;
+  height: 230px;
+  background: #45583f;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 120px;
+  flex-shrink: 0;
+}
+
+.detail-info h1 {
+  color: #f5b942;
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.detail-info p {
+  color: #ddd;
+  line-height: 1.8;
+  margin: 10px 0;
+}
+
+.detail-info h3 {
+  margin-top: 20px;
+}
+
+.btn-favorit {
+  padding: 12px 20px;
+  margin-top: 20px;
+  background: #8b3030;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.tentang {
+  min-height: 500px;
+  line-height: 1.9;
+}
+
+.tentang h1 {
+  margin: 20px 0;
+}
+
+.tentang h2 {
+  margin: 25px 0 10px;
+  color: #f5b942;
+}
+
+.intro {
+  margin-bottom: 25px;
+}
+
+.not-found {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.not-found h1 {
+  font-size: 90px;
+  color: #f5b942;
+}
+
+.not-found p {
+  margin-top: 15px;
+  color: #ddd;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-icon {
+    margin-top: 30px;
+  }
+
+  .grid,
+  .guide-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detail {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid,
+  .guide-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-menu {
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
