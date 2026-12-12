@@ -1,0 +1,26 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// Dipertahankan agar tabel Note beserta datanya tidak di-drop saat db push
+model Note {
+  id        Int      @id @default(autoincrement())
+  title     String
+  content   String?
+  createdAt DateTime @default(now())
+}
+
+// Model baru untuk tugas Katalog Film
+model Film {
+  id            Int      @id @default(autoincrement())
+  judul         String
+  tahunRilis    Int
+  sudahDitonton Boolean  @default(false)
+  tanggalMasuk  DateTime @default(now())
+}
